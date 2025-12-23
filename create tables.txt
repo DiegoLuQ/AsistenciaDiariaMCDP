@@ -1,0 +1,5 @@
+create table softland.TI_RH_respxarean
+(codarn varchar(3),
+email    varchar(255));
+
+
